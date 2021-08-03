@@ -1,1 +1,1 @@
-Jz compile and run
+Just compile and run
